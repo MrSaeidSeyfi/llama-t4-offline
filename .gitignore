@@ -2,4 +2,6 @@ work/
 dist/
 *.tar
 *.tar.gz
+*.7z
 *.run
+archive-password.txt

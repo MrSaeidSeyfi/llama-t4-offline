@@ -4,32 +4,10 @@
 
 مدل GGUF داخل بسته نیست.
 
-## دانلود مستقیم
-
-گیت‌هاب فایل بزرگ‌تر از ۲ گیگابایت را یکجا قبول نمی‌کند. فایل tar به سه بخش تقسیم شده است. هر سه را دانلود کنید:
-
-- https://github.com/MrSaeidSeyfi/llama-t4-offline/releases/download/v1.0.0/llama-t4-offline-ubuntu24.04.tar.part00
-- https://github.com/MrSaeidSeyfi/llama-t4-offline/releases/download/v1.0.0/llama-t4-offline-ubuntu24.04.tar.part01
-- https://github.com/MrSaeidSeyfi/llama-t4-offline/releases/download/v1.0.0/llama-t4-offline-ubuntu24.04.tar.part02
-
-صفحه انتشار:
-
-https://github.com/MrSaeidSeyfi/llama-t4-offline/releases/tag/v1.0.0
-
-بعد از دانلود هر سه بخش، در همان پوشه:
+فایل قابل دانلود، آرشیو رمزدار `llama-t4-offline-ubuntu24.04.7z` است. بعد از باز کردن با رمز:
 
 ```bash
-cat llama-t4-offline-ubuntu24.04.tar.part00 \
-    llama-t4-offline-ubuntu24.04.tar.part01 \
-    llama-t4-offline-ubuntu24.04.tar.part02 \
-    > llama-t4-offline-ubuntu24.04.tar
-
-echo "ea7806f0c92699a2af6e8683d8ba8eb30a6e5e76fa1f9a8b7c35c9a3591d3aff  llama-t4-offline-ubuntu24.04.tar" | sha256sum -c
-```
-
-## نصب روی سرور
-
-```bash
+7z x llama-t4-offline-ubuntu24.04.7z
 tar -xf llama-t4-offline-ubuntu24.04.tar
 cd llama-t4-offline
 sudo ./install.sh
@@ -41,4 +19,4 @@ sudo cp /path/to/model.gguf /opt/llama-t4/models/
 
 جزئیات نصب داخل خود بسته tar است.
 
-این مخزن اسکریپت‌های نصب را نگه می‌دارد. درایور، CUDA، و باینری‌ها در فایل‌های انتشار هستند، نه داخل تاریخچه git.
+این مخزن اسکریپت‌های نصب را نگه می‌دارد. درایور، CUDA، و باینری‌ها حجم زیادی دارند و داخل git نیستند.
