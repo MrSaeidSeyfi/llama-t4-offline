@@ -1,0 +1,13 @@
+مدل داخل این بسته نیست.
+
+فایل مدل با پسوند .gguf را در همین پوشه بگذارید:
+
+  /opt/llama-t4/models/
+
+بعد از نصب:
+
+  /opt/llama-t4/run-server.sh
+
+یا مسیر مدل را مستقیم بدهید:
+
+  /opt/llama-t4/run-server.sh /opt/llama-t4/models/your-model.gguf

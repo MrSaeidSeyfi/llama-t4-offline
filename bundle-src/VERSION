@@ -1,0 +1,10 @@
+llama-t4-offline
+target_os=Ubuntu 24.04 x86_64
+target_kernel=6.8.0-53-generic
+gpu=2x NVIDIA Tesla T4
+cuda_arch=sm_75
+nvidia_driver=580.167.08
+cuda_toolkit=12.9.86
+llama_cpp=v1.2.0
+llama_cpp_commit=7b923e60af99239b876f33c192b736623ab573cf
+model=not included
